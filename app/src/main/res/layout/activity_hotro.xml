@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".HotroActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="69dp"
+        android:layout_marginLeft="5dp"
+        android:layout_marginTop="35dp"
+        android:layout_marginRight="5dp"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@+id/imgLeft"
+            android:layout_width="wrap_content"
+            android:layout_height="70dp"
+            app:srcCompat="@drawable/left" />
+
+        <TextView
+            android:id="@+id/txtMnpt"
+            android:layout_width="350dp"
+            android:layout_height="70dp"
+            android:layout_marginRight="35dp"
+            android:gravity="center"
+            android:text="Trợ giúp - Liên hệ"
+            android:textColor="#033859"
+            android:textSize="25sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="398dp"
+        android:layout_height="94dp"
+        android:layout_marginStart="5dp"
+        android:layout_marginBottom="12dp"
+        android:background="@drawable/bg_htro"
+        android:orientation="horizontal"
+        android:padding="20dp">
+
+        <ImageView
+
+            android:id="@+id/imgphone"
+            android:layout_width="wrap_content"
+            android:layout_height="55dp"
+            android:padding="10dp"
+            android:src="@drawable/phone" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/txtTd"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Tổng đài"
+                android:textColor="#033859"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txtsdt"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="(028) 7300 1009"
+                android:textColor="#6B7682"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="398dp"
+        android:layout_height="94dp"
+        android:layout_marginStart="5dp"
+        android:layout_marginBottom="12dp"
+        android:background="@drawable/bg_htro"
+        android:orientation="horizontal"
+        android:padding="20dp">
+
+        <ImageView
+
+            android:id="@+id/imgemail"
+            android:layout_width="wrap_content"
+            android:layout_height="55dp"
+            android:padding="10dp"
+            android:src="@drawable/email" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/txtEmail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Email"
+                android:textColor="#033859"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txtmail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="cs@katinat.vn"
+                android:textColor="#6B7682"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="398dp"
+        android:layout_height="94dp"
+        android:layout_marginStart="5dp"
+        android:layout_marginBottom="12dp"
+        android:background="@drawable/bg_htro"
+        android:orientation="horizontal"
+        android:padding="20dp">
+
+        <ImageView
+
+            android:id="@+id/imgWeb"
+            android:layout_width="wrap_content"
+            android:layout_height="55dp"
+            android:padding="10dp"
+            android:src="@drawable/web" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/txtWebsite"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Website"
+                android:textColor="#033859"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txtWeb"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="http://katinat.vn/"
+                android:textColor="#6B7682"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="398dp"
+        android:layout_height="94dp"
+        android:layout_marginStart="5dp"
+        android:layout_marginBottom="12dp"
+        android:background="@drawable/bg_htro"
+        android:orientation="horizontal"
+        android:padding="20dp">
+
+        <ImageView
+
+            android:id="@+id/imgFb"
+            android:layout_width="wrap_content"
+            android:layout_height="55dp"
+            android:padding="10dp"
+            android:src="@drawable/share" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/txtFb"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Facebook"
+                android:textColor="#033859"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txtFace"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="https://www.facebook.com/katinat.vn"
+                android:textColor="#6B7682"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="398dp"
+        android:layout_height="94dp"
+        android:layout_marginStart="5dp"
+        android:layout_marginBottom="12dp"
+        android:background="@drawable/bg_htro"
+        android:orientation="horizontal"
+        android:padding="20dp">
+
+        <ImageView
+
+            android:id="@+id/imgPh"
+            android:layout_width="wrap_content"
+            android:layout_height="55dp"
+            android:padding="10dp"
+            android:src="@drawable/question" />
+
+        <TextView
+            android:id="@+id/txtPh"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Phản hồi và hỗ trợ"
+            android:textColor="#033859"
+            android:textSize="20sp"
+            android:layout_gravity="center"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="25dp"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@+id/imgLeft"
+            android:layout_width="wrap_content"
+            android:layout_height="47dp"
+            android:contentDescription="Back"
+            android:padding="10dp"
+            android:src="@drawable/left" />
+
+        <TextView
+            android:id="@+id/txtTitle"
+            android:layout_width="280dp"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:text="Về chúng tôi"
+            android:textColor="#033859"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_marginTop="15dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/txt0"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:paddingBottom="10dp"
+            android:text="KATINAT - HÀNH TRÌNH CHINH PHỤC PHONG VỊ MỚI\n\n"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txt1"
+            android:layout_width="match_parent"
+            android:layout_height="62dp"
+            android:text="KATINAT không ngừng theo đuổi sứ mệnh mang phong vị mới từ những vùng đất trứ danh tại Việt Nam và trên thế giới đến khách hàng."
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/txt2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Từ niềm đam mê khám phá hương vị ở những vùng đất mới với độ cao, thổ nhưỡng, độ ẩm và khí hậu tuyệt vời mà thiên nhiên ban tặng, những nghệ nhân KATINAT bắt đầu hành trình chinh phục khai phá nguồn nguyên liệu tinh hoa. Từng búp trà, từng hạt cà phê là nguồn cảm hứng bất tận cho những công thức đột phá, những sản phẩm tâm huyết giúp KATINAT chinh phục vị giác của khách hàng."
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/txt3"
+            android:layout_width="match_parent"
+            android:layout_height="62dp"
+            android:text="KATINAT tự hào mang đến những sản phẩm với hương vị đặc sắc và bạn chính là một phần đặc biệt của “Hành trình chinh phục phong vị mới”."
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/txt4"
+            android:layout_width="match_parent"
+            android:layout_height="37dp"
+            android:text="CÔNG TY CỔ PHẦN CAFÉ KATINAT"
+            android:textSize="20sp"
+            android:layout_marginTop="20dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txt5"
+            android:layout_width="match_parent"
+            android:layout_height="62dp"
+            android:text="Giấy chứng nhận đăng ký kinh doanh số 0316612746 do Sở Kế hoạch và Đầu tư Thành phố Hồ Chí Minh cấp lần đầu ngày 27/11/2020."
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/txt6"
+            android:layout_width="match_parent"
+            android:layout_height="47dp"
+            android:text="Địa chỉ trụ sở: 91 Đồng Khởi, Phường Bến Nghé, Quận 1, Thành phố Hồ Chí Minh."
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/txt7"
+            android:layout_width="match_parent"
+            android:layout_height="29dp"
+            android:text="Điện thoại: cs@katinat.vn"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/txt8"
+            android:layout_width="match_parent"
+            android:layout_height="34dp"
+            android:text="Email: 028 3825 6679"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/txt9"
+            android:layout_width="match_parent"
+            android:layout_height="37dp"
+            android:text="Liên hệ phản ánh chất lượng hàng hóa , dịch vụ: "
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/txt10"
+            android:layout_width="match_parent"
+            android:layout_height="37dp"
+            android:text="Điện thoại: (028) 7300 1009"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/txt11"
+            android:layout_width="match_parent"
+            android:layout_height="47dp"
+            android:text="Email: cs@katinat.vn"
+            android:textSize="16sp" />
+    </LinearLayout>
+
+</LinearLayout>

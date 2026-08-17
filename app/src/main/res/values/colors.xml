@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="xanh">#033859</color>
+    <color name="yellow">#BD9168</color>
+    <color name="light_blue_600">#FF039BE5</color>
+    <color name="light_blue_900">#FF01579B</color>
+    <color name="light_blue_A200">#FF40C4FF</color>
+    <color name="light_blue_A400">#FF00B0FF</color>
+    <color name="black_overlay">#66000000</color>
+    <color name="vangnhat">#f4f1ea</color>
+    <color name="kati">#033859</color>
+    <color name="text">#A08438</color>
+    <color name="xam">#DBDBDA</color>
+    <color name="vang">#785627</color>
+
+
+
+</resources>

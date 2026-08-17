@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Màu nền cho nút -->
+    <solid android:color="#6200EE" />
+
+    <!-- Bo tròn các góc của nút -->
+    <corners android:radius="16dp" />
+
+    <!-- Viền của nút -->
+    <stroke
+        android:color="#3700B3"
+        android:width="2dp" />
+
+    <!-- Khoảng cách giữa viền và văn bản -->
+    <padding
+        android:left="16dp"
+        android:top="8dp"
+        android:right="16dp"
+        android:bottom="8dp" />
+</shape>

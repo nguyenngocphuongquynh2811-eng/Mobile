@@ -1,0 +1,1112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F6F5F5"
+    android:backgroundTint="#F5F6F5F5"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/xanh"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@+id/imgLeft"
+            android:layout_width="40dp"
+            android:layout_height="106dp"
+            android:layout_marginLeft="10dp"
+            app:srcCompat="@drawable/left2" />
+
+        <TextView
+            android:id="@+id/txtBanner"
+            android:layout_width="337dp"
+            android:layout_height="match_parent"
+            android:background="#033859"
+            android:gravity="center"
+            android:text="KATINAT"
+            android:textColor="#BD9168"
+            android:textSize="30dp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" >
+
+            <!-- Phần tìm kiếm và lọc -->
+            <LinearLayout
+                android:id="@+id/search_bar"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:id="@+id/imgtim"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:scaleType="fitCenter"
+                    app:srcCompat="@drawable/tim" />
+
+                <LinearLayout
+                    android:layout_width="268dp"
+                    android:layout_height="match_parent"
+                    android:background="#FFFFFF"
+                    android:orientation="horizontal"
+                    android:padding="12dp">
+
+                    <EditText
+                        android:id="@+id/edtTimkiemcuahang"
+                        android:layout_width="277dp"
+                        android:layout_height="23dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/exedt"
+                        android:hint="Tìm kiếm cửa hàng"
+                        android:minHeight="48dp"
+                        android:paddingLeft="10dp"
+                        android:textColorHint="#757575"
+                        tools:ignore="TouchTargetSizeCheck" />
+
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/btnds"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="#1E4362"
+                    android:text="Danh sách"
+                    android:textSize="14sp" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/all_button_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btntatca"
+                    android:layout_width="wrap_content"
+                    android:layout_height="48dp"
+                    android:layout_marginLeft="5dp"
+                    android:backgroundTint="#1E4362"
+                    android:text="Tất cả"
+                    android:textSize="14sp" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/filter_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <Spinner
+                    android:id="@+id/tinhthanhpho"
+                    android:layout_width="140dp"
+                    android:layout_height="48dp"
+                    android:spinnerMode="dropdown" />
+
+                <Spinner
+                    android:id="@+id/quanhuyen"
+                    android:layout_width="149dp"
+                    android:layout_height="48dp"
+                    android:layout_marginLeft="5dp" />
+
+                <Button
+                    android:id="@+id/btnloc"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="5dp"
+                    android:backgroundTint="#1E4362"
+                    android:text="Lọc" />
+
+            </LinearLayout>
+
+            <!-- CỬA HÀNG 1 -->
+            <LinearLayout
+                android:id="@+id/store_container_1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- Thông tin cửa hàng -->
+                <LinearLayout
+                    android:id="@+id/store_info_1"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal">
+
+                    <ImageButton
+                        android:id="@+id/imganh1"
+                        android:layout_width="120dp"
+                        android:layout_height="144dp"
+                        android:background="@drawable/exedt"
+                        android:contentDescription="@string/app_name"
+                        android:scaleType="fitCenter"
+                        app:srcCompat="@drawable/quan1" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/tvkatinatq1"
+                            style="@android:style/Widget.TextView"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="5dp"
+                            android:text="KATINAT Đồng Khởi - Quận1"
+                            android:textColor="#1E4362"
+                            android:textSize="16sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/tvdaichi1"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginVertical="8dp"
+                            android:layout_marginLeft="5dp"
+                            android:text="91 Đường Đồng Khởi, Phường Bến Nghé, District 1, Ho Chi Minh City, Vietnam"
+                            android:textColor="#1E4362"
+                            android:textSize="16sp" />
+
+                        <TextView
+                            android:id="@+id/tvgiomocua1"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="5dp"
+                            android:text="Giờ mở cửa: 07:00"
+                            android:textColor="#1E4362"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/tvgiodongcua1"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="5dp"
+                            android:text="Giờ đóng cửa: 22:30"
+                            android:textColor="#1E4362"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+
+                    </LinearLayout>
+
+                    <ImageView
+                        android:id="@+id/imgRight1"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        app:srcCompat="@drawable/right" />
+
+                </LinearLayout>
+
+                <!-- Nút đặt món -->
+                <LinearLayout
+                    android:id="@+id/order_button_1"
+                    android:layout_width="match_parent"
+                    android:layout_height="53dp"
+                    android:orientation="horizontal">
+
+                    <ImageButton
+                        android:id="@+id/imgdatmon1"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:background="@drawable/exedt"
+                        android:contentDescription="@string/app_name"
+                        android:scaleType="fitCenter"
+                        app:srcCompat="@drawable/datmon" />
+
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- CỬA HÀNG 2 -->
+            <LinearLayout
+                android:id="@+id/store_container_2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- Thông tin cửa hàng -->
+                <LinearLayout
+                    android:id="@+id/store_info_2"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal">
+
+                    <ImageButton
+                        android:id="@+id/imganh2"
+                        android:layout_width="120dp"
+                        android:layout_height="144dp"
+                        android:background="@drawable/exedt"
+                        android:scaleType="fitCenter"
+                        app:srcCompat="@drawable/cr2" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/tvkatinatq7"
+                            style="@android:style/Widget.TextView"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="5dp"
+                            android:text="KATINAT Crescent Residence 2"
+                            android:textColor="#1E4362"
+                            android:textSize="16sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/tvdiachi2"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="5dp"
+                            android:text="107 Đường Tôn Dật Tiên, Khu đô thị Phú Mỹ Hưng, Tân Phú, District 7, Ho Chi Minh City, Viet Nam"
+                            android:textColor="#1E4362"
+                            android:textSize="16sp" />
+
+                        <TextView
+                            android:id="@+id/tvgiomocua2"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="5dp"
+                            android:text="Giờ mở cửa: 07:00"
+                            android:textColor="#1E4362"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/tvgiodongcua2"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="5dp"
+                            android:text="Giờ đóng cửa: 22:30"
+                            android:textColor="#1E4362"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+
+                    </LinearLayout>
+
+                    <ImageView
+                        android:id="@+id/imgRight2"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        app:srcCompat="@drawable/right" />
+                </LinearLayout>
+
+                <!-- Nút đặt món -->
+                <LinearLayout
+                    android:id="@+id/order_button_2"
+                    android:layout_width="match_parent"
+                    android:layout_height="53dp"
+                    android:orientation="horizontal">
+
+                    <ImageButton
+                        android:id="@+id/imgdatmon2"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:background="@drawable/exedt"
+                        android:contentDescription="@string/app_name"
+                        android:scaleType="fitCenter"
+                        app:srcCompat="@drawable/datmon" />
+
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- CỬA HÀNG 3 -->
+            <LinearLayout
+                android:id="@+id/store_container_3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- Thông tin cửa hàng -->
+                <LinearLayout
+                    android:id="@+id/store_info_3"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal">
+
+                    <ImageButton
+                        android:id="@+id/imganh3"
+                        android:layout_width="120dp"
+                        android:layout_height="144dp"
+                        android:background="@drawable/exedt"
+                        android:scaleType="fitCenter"
+                        app:srcCompat="@drawable/bh" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/tvkatinatbhdk"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="5dp"
+                            android:text="KATINAT Biên Hòa - Đồng Khởi"
+                            android:textColor="#1E4362"
+                            android:textSize="16sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/tvdiachi3"
+                            android:layout_width="match_parent"
+                            android:layout_marginVertical="8dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="5dp"
+                            android:text="277 Đường Đồng Khởi, Tân Mai, Thành phố Biên Hòa, Đồng Nai, Vietnam"
+                            android:textColor="#1E4362"
+                            android:textSize="16sp" />
+
+                        <TextView
+                            android:id="@+id/tvgiomocua3"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="5dp"
+                            android:text="Giờ mở cửa: 07:00"
+                            android:textColor="#1E4362"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/tvgiodongcua3"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="5dp"
+                            android:text="Giờ đóng cửa: 22:30"
+                            android:textColor="#1E4362"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+
+                    <ImageView
+                        android:id="@+id/imgRight3"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        app:srcCompat="@drawable/right" />
+
+                </LinearLayout>
+
+                <!-- Nút đặt món -->
+                <LinearLayout
+                    android:id="@+id/order_button_3"
+                    android:layout_width="match_parent"
+                    android:layout_height="53dp"
+                    android:orientation="horizontal">
+
+                    <ImageButton
+                        android:id="@+id/imgdatmon3"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:background="@drawable/exedt"
+                        android:contentDescription="@string/app_name"
+                        android:scaleType="fitCenter"
+                        app:srcCompat="@drawable/datmon" />
+
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- CỬA HÀNG 4 -->
+            <LinearLayout
+                android:id="@+id/store_container_4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- Thông tin cửa hàng -->
+                <LinearLayout
+                    android:id="@+id/store_info_4"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal">
+
+                    <ImageButton
+                        android:id="@+id/imganh4"
+                        android:layout_width="120dp"
+                        android:layout_height="144dp"
+                        android:background="@drawable/exedt"
+                        android:contentDescription="@string/app_name"
+                        android:scaleType="fitCenter"
+                        app:srcCompat="@drawable/bd" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/tvkatinatbd"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="5dp"
+                            android:text="KATINAT Bình Dương"
+                            android:textColor="#1E4362"
+                            android:textSize="16sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/tvdiachi4"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="5dp"
+                            android:text="50 Bạch Đằng, Phú Cường, Thủ Dầu Một, Binh Duong, Vietnam"
+                            android:textColor="#1E4362"
+                            android:textSize="16sp" />
+
+                        <TextView
+                            android:id="@+id/tvgiomocua4"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="5dp"
+                            android:text="Giờ mở cửa: 07:00"
+                            android:textColor="#1E4362"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/tvgiodongcua4"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="5dp"
+                            android:text="Giờ đóng cửa: 22:30"
+                            android:textColor="#1E4362"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+
+                    <ImageView
+                        android:id="@+id/imgRight4"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        app:srcCompat="@drawable/right" />
+                </LinearLayout>
+
+                <!-- Nút đặt món -->
+                <LinearLayout
+                    android:id="@+id/order_button_4"
+                    android:layout_width="match_parent"
+                    android:layout_height="53dp"
+                    android:orientation="horizontal">
+
+                    <ImageButton
+                        android:id="@+id/imgdatmon4"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:background="@drawable/exedt"
+                        android:contentDescription="@string/app_name"
+                        android:scaleType="fitCenter"
+                        app:srcCompat="@drawable/datmon" />
+
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- CỬA HÀNG 5 -->
+            <LinearLayout
+                android:id="@+id/store_container_5"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- Thông tin cửa hàng -->
+                <LinearLayout
+                    android:id="@+id/store_info_5"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal">
+
+                    <ImageButton
+                        android:id="@+id/imganh5"
+                        android:layout_width="120dp"
+                        android:layout_height="144dp"
+                        android:background="@drawable/exedt"
+                        android:contentDescription="@string/app_name"
+                        android:scaleType="fitCenter"
+                        app:srcCompat="@drawable/quan8" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/tvkatinatq8"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="5dp"
+                            android:text="KATINAT Tạ Quang Bửu"
+                            android:textColor="#1E4362"
+                            android:textSize="16sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/tvdiachi5"
+                            android:layout_width="match_parent"
+                            android:layout_marginVertical="8dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="5dp"
+                            android:text="815 Đường Tạ Quang Bửu, phường 5, District 8, Ho Chi Minh City, Vietnam"
+                            android:textColor="#1E4362"
+                            android:textSize="16sp" />
+
+                        <TextView
+                            android:id="@+id/tvgiomocua5"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="5dp"
+                            android:text="Giờ mở cửa: 07:00"
+                            android:textColor="#1E4362"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/tvgiodongcua5"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="5dp"
+                            android:text="Giờ đóng cửa: 22:30"
+                            android:textColor="#1E4362"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+                    <ImageView
+                        android:id="@+id/imgRight5"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        app:srcCompat="@drawable/right" />
+                </LinearLayout>
+
+                <!-- Nút đặt món -->
+                <LinearLayout
+                    android:id="@+id/order_button_5"
+                    android:layout_width="match_parent"
+                    android:layout_height="53dp"
+                    android:orientation="horizontal">
+
+                    <ImageButton
+                        android:id="@+id/imgdatmon5"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:background="@drawable/exedt"
+                        android:contentDescription="@string/app_name"
+                        android:scaleType="fitCenter"
+                        app:srcCompat="@drawable/datmon" />
+
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- CỬA HÀNG 6 -->
+            <LinearLayout
+                android:id="@+id/store_container_6"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- Thông tin cửa hàng -->
+                <LinearLayout
+                    android:id="@+id/store_info_6"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal">
+
+                    <ImageButton
+                        android:id="@+id/imganh6"
+                        android:layout_width="120dp"
+                        android:layout_height="144dp"
+                        android:background="@drawable/exedt"
+                        android:contentDescription="@string/app_name"
+                        android:scaleType="fitCenter"
+                        app:srcCompat="@drawable/lm81" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/tvkatinatlm81"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="5dp"
+                            android:text="KATINAT Landmark81"
+                            android:textColor="#1E4362"
+                            android:textSize="16sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/tvdiachi6"
+                            android:layout_width="match_parent"
+                            android:layout_marginVertical="8dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="5dp"
+                            android:text="Vinhomes Central Park, Phường 22, Bình Thạnh, Ho Chi Minh City, Vietnam"
+                            android:textColor="#1E4362"
+                            android:textSize="16sp" />
+
+                        <TextView
+                            android:id="@+id/tvgiomocua6"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="5dp"
+                            android:text="Giờ mở cửa: 07:00 30"
+                            android:textColor="#1E4362"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/tvgiodongcua6"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="5dp"
+                            android:text="Giờ đóng cửa: 22:30"
+                            android:textColor="#1E4362"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+
+                    </LinearLayout>
+
+                    <ImageView
+                        android:id="@+id/imgRight6"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        app:srcCompat="@drawable/right" />
+                </LinearLayout>
+
+                <!-- Nút đặt món -->
+                <LinearLayout
+                    android:id="@+id/order_button_6"
+                    android:layout_width="match_parent"
+                    android:layout_height="53dp"
+                    android:orientation="horizontal">
+
+                    <ImageButton
+                        android:id="@+id/imgdatmon6"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:background="@drawable/exedt"
+                        android:contentDescription="@string/app_name"
+                        android:scaleType="fitCenter"
+                        app:srcCompat="@drawable/datmon" />
+
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- CỬA HÀNG 7 -->
+            <LinearLayout
+                android:id="@+id/store_container_7"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- Thông tin cửa hàng -->
+                <LinearLayout
+                    android:id="@+id/store_info_7"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal">
+
+                    <ImageButton
+                        android:id="@+id/imganh7"
+                        android:layout_width="120dp"
+                        android:layout_height="144dp"
+                        android:background="@drawable/exedt"
+                        android:contentDescription="@string/app_name"
+                        android:scaleType="fitCenter"
+                        app:srcCompat="@drawable/nguyengiatri" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/tvkatinatngt"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="5dp"
+                            android:text="KATINAT Nguyễn Gia Trí"
+                            android:textColor="#1E4362"
+                            android:textSize="16sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/tvdiachi7"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginVertical="8dp"
+                            android:layout_marginLeft="5dp"
+                            android:text="6 Nguyễn Gia Trí, Phường 25, Bình Thạnh, Ho Chi Minh City, Vietnam "
+                            android:textColor="#1E4362"
+                            android:textSize="16sp" />
+
+                        <TextView
+                            android:id="@+id/tvgiomocua7"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="5dp"
+                            android:text="Giờ mở cửa: 07:00"
+                            android:textColor="#1E4362"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/tvgiodongcua7"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="5dp"
+                            android:text="Giờ đóng cửa: 22:30"
+                            android:textColor="#1E4362"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+                    <ImageView
+                        android:id="@+id/imgRight7"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        app:srcCompat="@drawable/right" />
+                </LinearLayout>
+
+                <!-- Nút đặt món -->
+                <LinearLayout
+                    android:id="@+id/order_button_7"
+                    android:layout_width="match_parent"
+                    android:layout_height="53dp"
+                    android:orientation="horizontal">
+
+                    <ImageButton
+                        android:id="@+id/imgdatmon7"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:background="@drawable/exedt"
+                        android:contentDescription="@string/app_name"
+                        android:scaleType="fitCenter"
+                        app:srcCompat="@drawable/datmon" />
+
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- CỬA HÀNG 8 -->
+            <LinearLayout
+                android:id="@+id/store_container_8"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- Thông tin cửa hàng -->
+                <LinearLayout
+                    android:id="@+id/store_info_8"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal">
+
+                    <ImageButton
+                        android:id="@+id/imganh8"
+                        android:layout_width="120dp"
+                        android:layout_height="144dp"
+                        android:background="@drawable/exedt"
+                        android:contentDescription="@string/app_name"
+                        android:scaleType="fitCenter"
+                        app:srcCompat="@drawable/nguyenson" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/tvkatinatns"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="5dp"
+                            android:text="KATNAT Nguyễn Sơn"
+                            android:textColor="#1E4362"
+                            android:textSize="16sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/tvdiachi8"
+                            android:layout_width="match_parent"
+                            android:layout_marginVertical="8dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="5dp"
+                            android:text="35 Nguyễn Sơn, Phu Thanh, Tân Phú, Ho Chi Minh City, Vietnam"
+                            android:textColor="#1E4362"
+                            android:textSize="16sp" />
+
+                        <TextView
+                            android:id="@+id/tvgiomocua8"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="5dp"
+                            android:text="Giờ mở cửa: 07:00"
+                            android:textColor="#1E4362"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/tvgiodongcua8"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="5dp"
+                            android:text="Giờ đóng cửa: 22:30"
+                            android:textColor="#1E4362"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+                    <ImageView
+                        android:id="@+id/imgRight8"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        app:srcCompat="@drawable/right" />
+                </LinearLayout>
+
+                <!-- Nút đặt món -->
+                <LinearLayout
+                    android:id="@+id/order_button_8"
+                    android:layout_width="match_parent"
+                    android:layout_height="53dp"
+                    android:orientation="horizontal">
+
+                    <ImageButton
+                        android:id="@+id/imgdatmon8"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:background="@drawable/exedt"
+                        android:contentDescription="@string/app_name"
+                        android:scaleType="fitCenter"
+                        app:srcCompat="@drawable/datmon" />
+
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- CỬA HÀNG 9 -->
+            <LinearLayout
+                android:id="@+id/store_container_9"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- Thông tin cửa hàng -->
+                <LinearLayout
+                    android:id="@+id/store_info_9"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal">
+
+                    <ImageButton
+                        android:id="@+id/imganh9"
+                        android:layout_width="120dp"
+                        android:layout_height="144dp"
+                        android:background="@drawable/exedt"
+                        android:contentDescription="@string/app_name"
+                        android:scaleType="fitCenter"
+                        app:srcCompat="@drawable/hoangdieu2" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/tvkatinathd2"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="5dp"
+                            android:text="KATINAT Hoàng Diệu 2"
+                            android:textColor="#1E4362"
+                            android:textSize="16sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/tvdiachi9"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="5dp"
+                            android:layout_marginVertical="8dp"
+                            android:text="123 Đường Hoàng Diệu 2, Linh Trung, Thủ Đức, Ho Chi Minh City, Vietnam"
+                            android:textColor="#1E4362"
+                            android:textSize="14sp" />
+
+                        <TextView
+                            android:id="@+id/tvgiomocua9"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="5dp"
+                            android:text="Giờ mở cửa: 07:00 "
+                            android:textColor="#1E4362"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/tvgiodongcua9"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="5dp"
+                            android:text="Giờ đóng cửa: 22:30"
+                            android:textColor="#1E4362"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+
+                    </LinearLayout>
+
+                    <ImageView
+                        android:id="@+id/imgRight9"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        app:srcCompat="@drawable/right" />
+                </LinearLayout>
+
+                <!-- Nút đặt món -->
+                <LinearLayout
+                    android:id="@+id/order_button_9"
+                    android:layout_width="match_parent"
+                    android:layout_height="53dp"
+                    android:orientation="horizontal">
+
+                    <ImageButton
+                        android:id="@+id/imgdatmon9"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:background="@drawable/exedt"
+                        android:contentDescription="@string/app_name"
+                        android:scaleType="fitCenter"
+                        app:srcCompat="@drawable/datmon" />
+
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- CỬA HÀNG 10 -->
+            <LinearLayout
+                android:id="@+id/store_container_10"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- Thông tin cửa hàng -->
+                <LinearLayout
+                    android:id="@+id/store_info_10"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal">
+
+                    <ImageButton
+                        android:id="@+id/imganh10"
+                        android:layout_width="120dp"
+                        android:layout_height="144dp"
+                        android:background="@drawable/exedt"
+                        android:contentDescription="@string/app_name"
+                        android:scaleType="fitCenter"
+                        app:srcCompat="@drawable/doxuanhop" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/tvkatinatdxh"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="5dp"
+                            android:text="KATINAT Đỗ Xuân Hợp"
+                            android:textColor="#1E4362"
+                            android:textSize="16sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/tvdiachi10"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginVertical="8dp"
+                            android:layout_marginLeft="5dp"
+                            android:text="01-03 Đường số 5 Phước Bình Quận 9 Thành phố Hồ Chí Minh, Vietnam"
+                            android:textColor="#1E4362"
+                            android:textSize="14sp" />
+
+                        <TextView
+                            android:id="@+id/tvgiomocua10"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="5dp"
+                            android:text="Giờ mở cửa: 07:00"
+                            android:textColor="#1E4362"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/tvdongcua10"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="5dp"
+                            android:text="Giờ đóng cửa: 22:30"
+                            android:textColor="#1E4362"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+
+                    <ImageView
+                        android:id="@+id/imgRight10"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        app:srcCompat="@drawable/right" />
+
+                </LinearLayout>
+
+                <!-- Nút đặt món -->
+                <LinearLayout
+                    android:id="@+id/order_button_10"
+                    android:layout_width="match_parent"
+                    android:layout_height="53dp"
+                    android:orientation="horizontal">
+
+                    <ImageButton
+                        android:id="@+id/imgdatmon10"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:background="@drawable/exedt"
+                        android:contentDescription="@string/app_name"
+                        android:scaleType="fitCenter"
+                        app:srcCompat="@drawable/datmon" />
+
+                </LinearLayout>
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:tools="http://schemas.android.com/tools" xmlns:android="http://schemas.android.com/apk/res/android">
+    <resources>
+        <color android:name="colorNormal" tools:ignore="ExtraText">#464547</color>  <!-- Màu khi nút bình thường -->
+        <color android:name="colorPressed">#0B2638</color>  <!-- Màu khi nút nhấn -->
+        <color android:name="colorDisabled">#464547</color>  <!-- Màu khi nút tắt -->
+    </resources>
+</selector>

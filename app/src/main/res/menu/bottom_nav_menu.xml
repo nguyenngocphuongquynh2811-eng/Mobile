@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/home"
+        android:title="Trang chủ" />
+
+    <item
+        android:id="@+id/nav_order"
+        android:icon="@drawable/cup"
+        android:title="Đặt nước" />
+
+    <item
+        android:id="@+id/nav_htro"
+        android:icon="@drawable/question"
+        android:title="Hỗ trợ" />
+
+    <item
+        android:id="@+id/nav_shop"
+        android:icon="@drawable/shop"
+        android:title="Cửa hàng" />
+
+    <item
+        android:id="@+id/nav_account"
+        android:icon="@drawable/human"
+        android:title="Tài khoản" />
+</menu>

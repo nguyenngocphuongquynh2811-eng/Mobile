@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Nút quay lại -->
+        <ImageView
+            android:id="@+id/imgleft"
+            android:layout_width="61dp"
+            android:layout_height="53dp"
+            android:contentDescription="Back"
+            android:padding="10dp"
+            android:src="@drawable/left" />
+
+        <!-- Tiêu đề -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ĐĂNG KÝ TÀI KHOẢN MỚI"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#2D3B40"
+            android:gravity="center"/>
+
+        <!-- Mô tả -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hãy điền thêm thông tin để nhận ngay phần thưởng chỉ dành riêng cho Katies mới lần đầu tiên đăng ký!"
+            android:textSize="14sp"
+            android:textColor="#6D6D6D"
+            android:gravity="center"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="20dp"/>
+
+
+
+        <!-- Nhập họ và tên -->
+        <EditText
+            android:id="@+id/edtFullName"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Họ và tên *"
+            android:background="@android:drawable/editbox_background"
+            android:padding="10dp"
+            android:textSize="16sp"
+            android:layout_marginBottom="10dp"/>
+
+
+
+        <!-- Tiêu đề "Thông tin đăng nhập" -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="THÔNG TIN ĐĂNG NHẬP"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#2D3B40"
+            android:layout_marginBottom="10dp"/>
+
+        <!-- Nhập mật khẩu -->
+        <EditText
+            android:id="@+id/edtPassword"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Mật khẩu *"
+            android:background="@android:drawable/editbox_background"
+            android:padding="10dp"
+            android:textSize="16sp"
+            android:inputType="textPassword"
+            android:layout_marginBottom="10dp"/>
+
+        <!-- Nhập lại mật khẩu -->
+        <EditText
+            android:id="@+id/edtConfirmPassword"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Nhập lại mật khẩu *"
+            android:background="@android:drawable/editbox_background"
+            android:padding="10dp"
+            android:textSize="16sp"
+            android:inputType="textPassword"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Checkbox đồng ý điều khoản -->
+        <CheckBox
+            android:id="@+id/chkAgree"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tôi đồng ý với chính sách điều khoản của KATINAT"
+            android:textSize="14sp"
+            android:textColor="#6D6D6D"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Nút Đăng ký -->
+        <Button
+            android:id="@+id/btnRegister"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:backgroundTint="#bd9168"
+            android:text="Đăng ký"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp" />
+    </LinearLayout>
+</ScrollView>

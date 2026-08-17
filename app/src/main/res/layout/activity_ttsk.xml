@@ -1,0 +1,422 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".TtskActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:layout_marginLeft="5dp"
+        android:layout_marginTop="35dp"
+        android:layout_marginRight="5dp"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@+id/imgLeft"
+            android:layout_width="wrap_content"
+            android:layout_height="70dp"
+            app:srcCompat="@drawable/left" />
+
+        <TextView
+            android:id="@+id/txtMnpt"
+            android:layout_width="350dp"
+            android:layout_height="70dp"
+            android:layout_marginRight="35dp"
+            android:gravity="center"
+            android:text="TIN TỨC - SỰ KIỆN"
+            android:textColor="#033859"
+            android:textSize="25sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="240dp">
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardView"
+                    android:layout_width="176dp"
+                    android:layout_height="226dp"
+                    android:layout_marginStart="20dp"
+                    android:layout_marginTop="2dp"
+                    android:padding="12dp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:id="@+id/imgQc1"
+                            android:layout_width="138dp"
+                            android:layout_height="176dp"
+                            android:layout_gravity="center"
+                            app:srcCompat="@drawable/qc1" />
+
+                        <TextView
+                            android:id="@+id/txtQc"
+                            android:layout_width="78dp"
+                            android:layout_height="10dp"
+                            android:layout_marginLeft="17dp"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/bg_qc"
+                            android:gravity="center"
+                            android:text="TIN TỨC - SỰ KIỆN"
+                            android:textColor="#FFFFFF"
+                            android:textSize="8sp"
+                            android:textStyle="italic" />
+
+                        <TextView
+                            android:id="@+id/txtQc1"
+                            android:layout_width="140dp"
+                            android:layout_height="25dp"
+                            android:layout_marginLeft="17dp"
+                            android:layout_marginTop="5dp"
+                            android:text="Cảnh báo: 'Làn gió nhiệt đới' đã đổ bộ vào KATINAT!"
+                            android:textColor="#033859"
+                            android:textSize="10sp"
+                            android:textStyle="bold|italic" />
+
+                    </LinearLayout>
+
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardView1"
+                    android:layout_width="176dp"
+                    android:layout_height="226dp"
+                    android:layout_marginTop="2dp"
+                    android:layout_marginEnd="20dp"
+                    android:padding="12dp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:id="@+id/imgQc2"
+                            android:layout_width="138dp"
+                            android:layout_height="176dp"
+                            android:layout_gravity="center"
+                            app:srcCompat="@drawable/qc2" />
+
+                        <TextView
+                            android:id="@+id/txtQc2"
+                            android:layout_width="78dp"
+                            android:layout_height="10dp"
+                            android:layout_marginLeft="17dp"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/bg_qc"
+                            android:gravity="center"
+                            android:text="TIN TỨC - SỰ KIỆN"
+                            android:textColor="#FFFFFF"
+                            android:textSize="8sp"
+                            android:textStyle="italic" />
+
+                        <TextView
+                            android:id="@+id/txtQc2_2"
+                            android:layout_width="140dp"
+                            android:layout_height="25dp"
+                            android:layout_marginLeft="17dp"
+                            android:layout_marginTop="5dp"
+                            android:text="Bộ sưu tập Latte Êm Mê chính thức ra mắt tại KATINAT!"
+                            android:textColor="#033859"
+                            android:textSize="10sp"
+                            android:textStyle="bold|italic" />
+
+                    </LinearLayout>
+
+                </androidx.cardview.widget.CardView>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="240dp">
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardView2"
+                    android:layout_width="176dp"
+                    android:layout_height="226dp"
+                    android:layout_marginStart="20dp"
+                    android:layout_marginTop="5dp"
+                    android:padding="12dp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:id="@+id/imgQc3"
+                            android:layout_width="138dp"
+                            android:layout_height="176dp"
+                            android:layout_gravity="center"
+                            app:srcCompat="@drawable/qc3" />
+
+                        <TextView
+                            android:id="@+id/txtQc3"
+                            android:layout_width="78dp"
+                            android:layout_height="10dp"
+                            android:layout_marginLeft="17dp"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/bg_qc"
+                            android:gravity="center"
+                            android:text="TIN TỨC - SỰ KIỆN"
+                            android:textColor="#FFFFFF"
+                            android:textSize="8sp"
+                            android:textStyle="italic" />
+
+                        <TextView
+                            android:id="@+id/txtQc3_3"
+                            android:layout_width="140dp"
+                            android:layout_height="25dp"
+                            android:layout_marginLeft="17dp"
+                            android:layout_marginTop="5dp"
+                            android:text="Cùng Taro Coco 'khai môn' cho một năm mới thật 'dừa ý'!"
+                            android:textColor="#033859"
+                            android:textSize="10sp"
+                            android:textStyle="bold|italic" />
+
+                    </LinearLayout>
+
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardView3"
+                    android:layout_width="176dp"
+                    android:layout_height="226dp"
+                    android:layout_marginTop="5dp"
+                    android:layout_marginEnd="20dp"
+                    android:padding="12dp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:id="@+id/imgQc4"
+                            android:layout_width="138dp"
+                            android:layout_height="176dp"
+                            android:layout_gravity="center"
+                            app:srcCompat="@drawable/qc4" />
+
+                        <TextView
+                            android:id="@+id/txtQc4"
+                            android:layout_width="78dp"
+                            android:layout_height="10dp"
+                            android:layout_marginLeft="17dp"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/bg_qc"
+                            android:gravity="center"
+                            android:text="TIN TỨC - SỰ KIỆN"
+                            android:textColor="#FFFFFF"
+                            android:textSize="8sp"
+                            android:textStyle="italic" />
+
+                        <TextView
+                            android:id="@+id/txtQc4_4"
+                            android:layout_width="140dp"
+                            android:layout_height="25dp"
+                            android:layout_marginLeft="17dp"
+                            android:layout_marginTop="5dp"
+                            android:text="Tết này, Katies đã 'hái hoa' Như Ý cho vạn sự như ý chưa?"
+                            android:textColor="#033859"
+                            android:textSize="10sp"
+                            android:textStyle="bold|italic" />
+
+                    </LinearLayout>
+
+                </androidx.cardview.widget.CardView>
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="240dp">
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardView4"
+                    android:layout_width="176dp"
+                    android:layout_height="226dp"
+                    android:layout_marginStart="20dp"
+                    android:layout_marginTop="5dp"
+                    android:padding="12dp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:id="@+id/imgQc5"
+                            android:layout_width="138dp"
+                            android:layout_height="176dp"
+                            android:layout_gravity="center"
+                            app:srcCompat="@drawable/qc5" />
+
+                        <TextView
+                            android:id="@+id/txtQc5"
+                            android:layout_width="78dp"
+                            android:layout_height="10dp"
+                            android:layout_marginLeft="17dp"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/bg_qc"
+                            android:gravity="center"
+                            android:text="TIN TỨC - SỰ KIỆN"
+                            android:textColor="#FFFFFF"
+                            android:textSize="8sp"
+                            android:textStyle="italic" />
+
+                        <TextView
+                            android:id="@+id/txtQc5_5"
+                            android:layout_width="140dp"
+                            android:layout_height="25dp"
+                            android:layout_marginLeft="17dp"
+                            android:layout_marginTop="5dp"
+                            android:text="KATINAT bến Bạch Đằng mở bán vé xem pháo hoa mừng..."
+                            android:textColor="#033859"
+                            android:textSize="10sp"
+                            android:textStyle="bold|italic" />
+
+                    </LinearLayout>
+
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardView5"
+                    android:layout_width="176dp"
+                    android:layout_height="226dp"
+                    android:layout_marginTop="5dp"
+                    android:layout_marginEnd="20dp"
+                    android:padding="12dp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:id="@+id/imgQc6"
+                            android:layout_width="138dp"
+                            android:layout_height="176dp"
+                            android:layout_gravity="center"
+                            app:srcCompat="@drawable/qc6" />
+
+                        <TextView
+                            android:id="@+id/txtQc6"
+                            android:layout_width="78dp"
+                            android:layout_height="10dp"
+                            android:layout_marginLeft="17dp"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/bg_qc"
+                            android:gravity="center"
+                            android:text="TIN TỨC - SỰ KIỆN"
+                            android:textColor="#FFFFFF"
+                            android:textSize="8sp"
+                            android:textStyle="italic" />
+
+                        <TextView
+                            android:id="@+id/txtQc6_6"
+                            android:layout_width="140dp"
+                            android:layout_height="25dp"
+                            android:layout_marginLeft="17dp"
+                            android:layout_marginTop="5dp"
+                            android:text="KATINAT chính thức ra mắt ly Vườn hạ - Phiên bản giới hạn..."
+                            android:textColor="#033859"
+                            android:textSize="10sp"
+                            android:textStyle="bold|italic" />
+                    </LinearLayout>
+
+                </androidx.cardview.widget.CardView>
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="240dp">
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardView6"
+                    android:layout_width="176dp"
+                    android:layout_height="226dp"
+                    android:layout_marginStart="20dp"
+                    android:layout_marginTop="5dp"
+                    android:padding="12dp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:id="@+id/imgQc7"
+                            android:layout_width="138dp"
+                            android:layout_height="176dp"
+                            android:layout_gravity="center"
+                            app:srcCompat="@drawable/qc7" />
+
+                        <TextView
+                            android:id="@+id/txtQc7"
+                            android:layout_width="78dp"
+                            android:layout_height="10dp"
+                            android:layout_marginLeft="17dp"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/bg_qc"
+                            android:gravity="center"
+                            android:text="TIN TỨC - SỰ KIỆN"
+                            android:textColor="#FFFFFF"
+                            android:textSize="8sp"
+                            android:textStyle="italic" />
+
+                        <TextView
+                            android:id="@+id/txtQc7_7"
+                            android:layout_width="140dp"
+                            android:layout_height="25dp"
+                            android:layout_marginLeft="17dp"
+                            android:layout_marginTop="5dp"
+                            android:text="Trà sữa Chôm Chôm - xưng vương ngày nắng hạ!"
+                            android:textColor="#033859"
+                            android:textSize="10sp"
+                            android:textStyle="bold|italic" />
+
+                    </LinearLayout>
+
+                </androidx.cardview.widget.CardView>
+
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>
